@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/libin2122/Leetcode-Solution/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/libin2122/Leetcode-Solution/tree/master/0021-merge-two-sorted-lists) |
+| [0206-reverse-linked-list](https://github.com/libin2122/Leetcode-Solution/tree/master/0206-reverse-linked-list) |
 ## Greedy
 |  |
 | ------- |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/libin2122/Leetcode-Solution/tree/master/0061-rotate-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0146-lru-cache](https://github.com/libin2122/Leetcode-Solution/tree/master/0146-lru-cache) |
+| [0206-reverse-linked-list](https://github.com/libin2122/Leetcode-Solution/tree/master/0206-reverse-linked-list) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/libin2122/Leetcode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Stack
 |  |
