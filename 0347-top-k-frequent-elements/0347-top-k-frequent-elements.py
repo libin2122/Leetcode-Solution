@@ -1,5 +1,17 @@
+import heapq
+
 class Solution:
+    """My Own Min-Heap Solution!!!"""
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
-       freq_nums=Counter(nums)
-       return (sorted(freq_nums,key=freq_nums.get,reverse=True))[:k]
-        
+        occur = {}
+        for num in nums:
+            occur[num] = occur.get(num, 0) + 1
+
+        heap = []
+
+        for key in occur:
+            heapq.heappush(heap, (occur[key], key))
+            if len(heap) > k:
+                heapq.heappop(heap)
+
+        return [i[1] for i in heap]
