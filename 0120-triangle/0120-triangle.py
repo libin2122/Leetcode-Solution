@@ -1,13 +1,17 @@
 class Solution:
-    def minimumTotal(self, t: List[List[int]]) -> int:
-        n=len(t)
-        for i in range(1, n):
-            t[i][0]+=t[i-1][0]
-            t[i][i]+=t[i-1][i-1]
-            for j in range(1, i):
-                t[i][j]+=min(t[i-1][j], t[i-1][j-1])
-        return min(t[-1])
-        
-        
+    def minimumTotal(self, triangle: List[List[int]]) -> int:
+        n = len(triangle)
+        dp = [[0] * n for _ in range(n)]
 
-        
+        # Initialize last row
+        for i in range(n):
+            dp[n - 1][i] = triangle[n - 1][i]
+
+        # Bottom-up DP
+        for i in range(n - 2, -1, -1):
+            for j in range(i, -1, -1):
+                down = triangle[i][j] + dp[i + 1][j]
+                downRight = triangle[i][j] + dp[i + 1][j + 1]
+                dp[i][j] = min(down, downRight)
+
+        return dp[0][0]
