@@ -10,23 +10,28 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def sortedListToBST(self, head: ListNode | None) -> TreeNode | None:
-        num=[]
-
-        while head:
-            num.append(head.val)
-            head=head.next
-            
-        def build(left,right):
-            if left>right:
-              return None
-            
-            mid=(left+right)//2
-            root=TreeNode(num[mid])
-            root.left=build(left,mid-1)
-            root.right=build(mid+1,right)
-            
-            return root
+    def sortedListToBST(self, head: Optional[ListNode]) -> Optional[TreeNode]:
         
-        return build(0,len(num)-1)
-                    
+        if not head:
+            return None
+        if not head.next:
+            return TreeNode(head.val)
+        
+        slow = head
+        slow_prev = slow    # used to break the connection for the root.left
+        fast = head
+        
+        while fast and fast.next:
+            slow_prev = slow
+            slow = slow.next
+            fast = fast.next.next
+        
+        if slow_prev:
+            slow_prev.next = None
+        
+        root = TreeNode(slow.val)
+
+        root.left = self.sortedListToBST(head)
+        root.right = self.sortedListToBST(slow.next)
+    
+        return root
