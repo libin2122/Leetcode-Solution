@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/libin2122/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/libin2122/Leetcode-Solution/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/libin2122/Leetcode-Solution/tree/master/0242-valid-anagram) |
+| [0412-fizz-buzz](https://github.com/libin2122/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/libin2122/Leetcode-Solution/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/libin2122/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/libin2122/Leetcode-Solution/tree/master/0062-unique-paths) |
 | [0149-max-points-on-a-line](https://github.com/libin2122/Leetcode-Solution/tree/master/0149-max-points-on-a-line) |
 | [0172-factorial-trailing-zeroes](https://github.com/libin2122/Leetcode-Solution/tree/master/0172-factorial-trailing-zeroes) |
+| [0412-fizz-buzz](https://github.com/libin2122/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
 | [1447-simplified-fractions](https://github.com/libin2122/Leetcode-Solution/tree/master/1447-simplified-fractions) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/libin2122/Leetcode-Solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/libin2122/Leetcode-Solution/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0059-spiral-matrix-ii) |
+| [0412-fizz-buzz](https://github.com/libin2122/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/libin2122/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/libin2122/Leetcode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Combinatorics
