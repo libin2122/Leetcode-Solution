@@ -1,34 +1,20 @@
-class MyQueue:
+class MyQueue(object):
     def __init__(self):
-        self.front: list[int] = []
-        self.back: list[int] = []
-
-    def push(self, x: int) -> None:
-        self.front.append(x)
-
-    def pop(self) -> int:
-        if len(self.back) == 0:
-            while len(self.front) != 0:
-                self.back.append(self.front.pop())
-
-        return self.back.pop()
-
-    def peek(self) -> int:
-        if len(self.back) == 0:
-            while len(self.front) != 0:
-                self.back.append(self.front.pop())
-
-        return self.back[-1]
-
-
-    def empty(self) -> bool:
-        return (len(self.front) + len(self.back)) == 0
-        
-
-
-# Your MyQueue object will be instantiated and called as such:
-# obj = MyQueue()
-# obj.push(x)
-# param_2 = obj.pop()
-# param_3 = obj.peek()
-# param_4 = obj.empty()
+        self.in_stk = []
+        self.out_stk = []
+	# Push element x to the back of queue...
+    def push(self, x):
+        self.in_stk.append(x)
+	# Remove the element from the front of the queue and returns it...
+    def pop(self):
+        self.peek()
+        return self.out_stk.pop()
+	# Get the front element...
+    def peek(self):
+        if not self.out_stk:
+            while self.in_stk:
+                self.out_stk.append(self.in_stk.pop())
+        return self.out_stk[-1]
+	# Return whether the queue is empty...
+    def empty(self):
+        return not self.in_stk and not self.out_stk
