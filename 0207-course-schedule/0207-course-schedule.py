@@ -1,32 +1,32 @@
+from collections import deque
+
+
 class Solution:
     def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
-        finished = set()
-        visited = set()
-        neighbors = {}
-        for i in prerequisites:
-            if i[0] in neighbors:
-                neighbors[i[0]].append(i[1])
-            else:
-                neighbors[i[0]] = [i[1]]
+        adjacency_list = [[] for _ in range(numCourses)]
+        in_degree = [0] * numCourses
+        courses_completed = 0
 
-        def dfs(node):
-            if node in finished:
-                return True
 
-            if node in visited:
-                return False
+        for course, prerequisite in prerequisites:
+            adjacency_list[prerequisite].append(course)
+            in_degree[course] += 1
 
-            visited.add(node)
 
-            for next_node in neighbors.get(node, []):
-                if not dfs(next_node):
-                    return False
-            finished.add(node)
-            visited.remove(node)
-            return True
+        q = deque([i for i in range(numCourses) if in_degree[i] == 0])
 
-        for i in range(numCourses):
-            if i not in finished and not dfs(i):
-                return False
-        
-        return True        
+
+        while q:
+            course = q.popleft()
+            courses_completed += 1
+
+
+            for neighbour in adjacency_list[course]:
+                in_degree[neighbour] -= 1
+
+
+                if in_degree[neighbour] == 0:
+                    q.append(neighbour)
+
+
+        return courses_completed == numCourses
