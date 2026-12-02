@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/libin2122/Leetcode-Solution/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/libin2122/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
+| [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/libin2122/Leetcode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3934-smallest-unique-subarray](https://github.com/libin2122/Leetcode-Solution/tree/master/3934-smallest-unique-subarray) |
 ## String
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/libin2122/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/libin2122/Leetcode-Solution/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/libin2122/Leetcode-Solution/tree/master/0242-valid-anagram) |
+| [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/libin2122/Leetcode-Solution/tree/master/1447-simplified-fractions) |
 ## Sliding Window
 |  |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/libin2122/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0733-flood-fill](https://github.com/libin2122/Leetcode-Solution/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
+| [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1514-path-with-maximum-probability](https://github.com/libin2122/Leetcode-Solution/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/1901-find-a-peak-element-ii) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/libin2122/Leetcode-Solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -159,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/libin2122/Leetcode-Solution/tree/master/0056-merge-intervals) |
 | [0242-valid-anagram](https://github.com/libin2122/Leetcode-Solution/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/libin2122/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
+| [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/libin2122/Leetcode-Solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## Backtracking
 |  |
@@ -267,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/libin2122/Leetcode-Solution/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/libin2122/Leetcode-Solution/tree/master/0743-network-delay-time) |
+| [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/libin2122/Leetcode-Solution/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -275,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/libin2122/Leetcode-Solution/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/libin2122/Leetcode-Solution/tree/master/0743-network-delay-time) |
+| [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/libin2122/Leetcode-Solution/tree/master/1971-find-if-path-exists-in-graph) |
 ## Bucket Sort
 |  |
@@ -316,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/libin2122/Leetcode-Solution/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
