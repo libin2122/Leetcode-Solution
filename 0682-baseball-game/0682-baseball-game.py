@@ -1,16 +1,16 @@
 class Solution:
     def calPoints(self, operations: list[str]) -> int:
-        stack = []
-
+        record = []
+        
         for op in operations:
             if op == "+":
-                stack.append(stack[-1] + stack[-2])
+                record.append(record[-1] + record[-2])
             elif op == "D":
-                stack.append(stack[-1]*2)
+                record.append(2 * record[-1])
             elif op == "C":
-                stack.pop()
-            else:          
-                stack.append(int(op))  
-
-        return sum(stack)        
+                record.pop()
+            else:
+                record.append(int(op))
+                
+        return sum(record)
         
