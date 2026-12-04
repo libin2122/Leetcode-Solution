@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
 | [0789-escape-the-ghosts](https://github.com/libin2122/Leetcode-Solution/tree/master/0789-escape-the-ghosts) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/libin2122/Leetcode-Solution/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+| [0999-available-captures-for-rook](https://github.com/libin2122/Leetcode-Solution/tree/master/0999-available-captures-for-rook) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/libin2122/Leetcode-Solution/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1480-running-sum-of-1d-array](https://github.com/libin2122/Leetcode-Solution/tree/master/1480-running-sum-of-1d-array) |
@@ -294,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/libin2122/Leetcode-Solution/tree/master/0064-minimum-path-sum) |
 | [0407-trapping-rain-water-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/libin2122/Leetcode-Solution/tree/master/0733-flood-fill) |
+| [0999-available-captures-for-rook](https://github.com/libin2122/Leetcode-Solution/tree/master/0999-available-captures-for-rook) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/libin2122/Leetcode-Solution/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/1901-find-a-peak-element-ii) |
 ## Simulation
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0412-fizz-buzz](https://github.com/libin2122/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/libin2122/Leetcode-Solution/tree/master/0682-baseball-game) |
+| [0999-available-captures-for-rook](https://github.com/libin2122/Leetcode-Solution/tree/master/0999-available-captures-for-rook) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/libin2122/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/libin2122/Leetcode-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/libin2122/Leetcode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
