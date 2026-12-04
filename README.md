@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0355-design-twitter](https://github.com/libin2122/Leetcode-Solution/tree/master/0355-design-twitter) |
 | [0451-sort-characters-by-frequency](https://github.com/libin2122/Leetcode-Solution/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/libin2122/Leetcode-Solution/tree/master/0496-next-greater-element-i) |
+| [0567-permutation-in-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0567-permutation-in-string) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/libin2122/Leetcode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0420-strong-password-checker](https://github.com/libin2122/Leetcode-Solution/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/libin2122/Leetcode-Solution/tree/master/0451-sort-characters-by-frequency) |
 | [0551-student-attendance-record-i](https://github.com/libin2122/Leetcode-Solution/tree/master/0551-student-attendance-record-i) |
+| [0567-permutation-in-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0567-permutation-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/libin2122/Leetcode-Solution/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/libin2122/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/libin2122/Leetcode-Solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/libin2122/Leetcode-Solution/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0567-permutation-in-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0567-permutation-in-string) |
 ## Array
 |  |
 | ------- |
@@ -152,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/libin2122/Leetcode-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/libin2122/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/libin2122/Leetcode-Solution/tree/master/0141-linked-list-cycle) |
+| [0567-permutation-in-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/libin2122/Leetcode-Solution/tree/master/0876-middle-of-the-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/libin2122/Leetcode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
