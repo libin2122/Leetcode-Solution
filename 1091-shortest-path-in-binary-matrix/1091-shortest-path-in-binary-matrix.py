@@ -38,4 +38,3 @@ class Solution:
                     q.append((nr, nc, dis + 1))
 
         return -1
-        
