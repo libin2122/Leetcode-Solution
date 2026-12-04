@@ -1,26 +1,18 @@
+from collections import deque
 class Solution:
-    def levelOrder(self, root: Optional[TreeNode]) -> List[List[int]]:
-        res = []
-
+    def levelOrder(self, root):
         if not root:
-            return res
-        
-        q = collections.deque()
-        q.append(root)
-    
+            return []
+        res = []
+        q = deque([root])
         while q:
-            same_level = []
-
-            for _ in range(len(q)):
+            level = []
+            for i in range(len(q)):
                 node = q.popleft()
-                same_level.append(node.val)
-
+                level.append(node.val)
                 if node.left:
                     q.append(node.left)
                 if node.right:
                     q.append(node.right)
-            
-            res.append(same_level)
-        
+            res.append(level)
         return res
-        
