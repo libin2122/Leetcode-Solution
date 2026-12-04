@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/libin2122/Leetcode-Solution/tree/master/0217-contains-duplicate) |
 | [0312-burst-balloons](https://github.com/libin2122/Leetcode-Solution/tree/master/0312-burst-balloons) |
 | [0347-top-k-frequent-elements](https://github.com/libin2122/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
+| [0407-trapping-rain-water-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0407-trapping-rain-water-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/libin2122/Leetcode-Solution/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/libin2122/Leetcode-Solution/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/libin2122/Leetcode-Solution/tree/master/0506-relative-ranks) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/libin2122/Leetcode-Solution/tree/master/0064-minimum-path-sum) |
+| [0407-trapping-rain-water-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/libin2122/Leetcode-Solution/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/libin2122/Leetcode-Solution/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/1901-find-a-peak-element-ii) |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/libin2122/Leetcode-Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/libin2122/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/libin2122/Leetcode-Solution/tree/master/0355-design-twitter) |
+| [0407-trapping-rain-water-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0407-trapping-rain-water-ii) |
 | [0506-relative-ranks](https://github.com/libin2122/Leetcode-Solution/tree/master/0506-relative-ranks) |
 | [0743-network-delay-time](https://github.com/libin2122/Leetcode-Solution/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/libin2122/Leetcode-Solution/tree/master/1514-path-with-maximum-probability) |
@@ -344,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/libin2122/Leetcode-Solution/tree/master/0102-binary-tree-level-order-traversal) |
 | [0207-course-schedule](https://github.com/libin2122/Leetcode-Solution/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0226-invert-binary-tree) |
+| [0407-trapping-rain-water-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/libin2122/Leetcode-Solution/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/libin2122/Leetcode-Solution/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/libin2122/Leetcode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
