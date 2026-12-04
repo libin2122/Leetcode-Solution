@@ -1,22 +1,14 @@
 class Solution:
-    def wordBreak(self, s: str, wordDict: List[str]) -> bool:
+    def wordBreak(self, s: str, wordDict: list[str]) -> bool:
+        word_set = set(wordDict)
+        dp = [False] * (len(s) + 1)
+        dp[0] = True  # Base case: empty string is always segmentable
         
-        def construct(current,wordDict, memo={}):
-            if current in memo:
-                return memo[current]
-
-            if not current:
-                return True
-
-            for word in wordDict:
-                if current.startswith(word):
-                    new_current = current[len(word):]
-                    if construct(new_current,wordDict,memo):
-                        memo[current] = True
-                        return True
-
-            memo[current] = False
-            return False
-
-        return construct(s,wordDict)
+        for i in range(1, len(s) + 1):
+            for j in range(i):
+                if dp[j] and s[j:i] in word_set:
+                    dp[i] = True
+                    break
+                    
+        return dp[len(s)]
         
