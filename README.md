@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/libin2122/Leetcode-Solution/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/libin2122/Leetcode-Solution/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/libin2122/Leetcode-Solution/tree/master/0506-relative-ranks) |
+| [0724-find-pivot-index](https://github.com/libin2122/Leetcode-Solution/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/libin2122/Leetcode-Solution/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/libin2122/Leetcode-Solution/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -422,5 +423,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/libin2122/Leetcode-Solution/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/libin2122/Leetcode-Solution/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
