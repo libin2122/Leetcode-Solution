@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/libin2122/Leetcode-Solution/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0567-permutation-in-string) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/libin2122/Leetcode-Solution/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/libin2122/Leetcode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/libin2122/Leetcode-Solution/tree/master/3678-smallest-absent-positive-greater-than-average) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/libin2122/Leetcode-Solution/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
 | [0789-escape-the-ghosts](https://github.com/libin2122/Leetcode-Solution/tree/master/0789-escape-the-ghosts) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/libin2122/Leetcode-Solution/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/libin2122/Leetcode-Solution/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1480-running-sum-of-1d-array](https://github.com/libin2122/Leetcode-Solution/tree/master/1480-running-sum-of-1d-array) |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0215-kth-largest-element-in-an-array](https://github.com/libin2122/Leetcode-Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/libin2122/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/libin2122/Leetcode-Solution/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Two Pointers
 |  |
 | ------- |
@@ -320,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0543-diameter-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/libin2122/Leetcode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/libin2122/Leetcode-Solution/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -333,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0543-diameter-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/libin2122/Leetcode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/libin2122/Leetcode-Solution/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
