@@ -246,10 +246,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0226-invert-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0543-diameter-of-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/libin2122/Leetcode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/libin2122/Leetcode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Tree
 |  |
 | ------- |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0226-invert-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0543-diameter-of-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/libin2122/Leetcode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -296,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/libin2122/Leetcode-Solution/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/libin2122/Leetcode-Solution/tree/master/0743-network-delay-time) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/libin2122/Leetcode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/libin2122/Leetcode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/libin2122/Leetcode-Solution/tree/master/1971-find-if-path-exists-in-graph) |
@@ -307,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/libin2122/Leetcode-Solution/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/libin2122/Leetcode-Solution/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/libin2122/Leetcode-Solution/tree/master/0743-network-delay-time) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/libin2122/Leetcode-Solution/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/libin2122/Leetcode-Solution/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/libin2122/Leetcode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
