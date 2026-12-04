@@ -50,4 +50,3 @@ class LRUCache:
 
         self.addNode(self.Node(key, value))
         self.m[key] = self.head.next
-        
