@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0567-permutation-in-string) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/libin2122/Leetcode-Solution/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+| [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/libin2122/Leetcode-Solution/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/libin2122/Leetcode-Solution/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/libin2122/Leetcode-Solution/tree/master/3678-smallest-absent-positive-greater-than-average) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0789-escape-the-ghosts](https://github.com/libin2122/Leetcode-Solution/tree/master/0789-escape-the-ghosts) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/libin2122/Leetcode-Solution/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0999-available-captures-for-rook](https://github.com/libin2122/Leetcode-Solution/tree/master/0999-available-captures-for-rook) |
+| [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/libin2122/Leetcode-Solution/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/libin2122/Leetcode-Solution/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1480-running-sum-of-1d-array](https://github.com/libin2122/Leetcode-Solution/tree/master/1480-running-sum-of-1d-array) |
@@ -417,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/libin2122/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/libin2122/Leetcode-Solution/tree/master/0451-sort-characters-by-frequency) |
+| [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/libin2122/Leetcode-Solution/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 ## Quickselect
 |  |
 | ------- |
