@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/libin2122/Leetcode-Solution/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/libin2122/Leetcode-Solution/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/libin2122/Leetcode-Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0198-house-robber](https://github.com/libin2122/Leetcode-Solution/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/libin2122/Leetcode-Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/libin2122/Leetcode-Solution/tree/master/0217-contains-duplicate) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/libin2122/Leetcode-Solution/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/libin2122/Leetcode-Solution/tree/master/0062-unique-paths) |
 | [0149-max-points-on-a-line](https://github.com/libin2122/Leetcode-Solution/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/libin2122/Leetcode-Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/libin2122/Leetcode-Solution/tree/master/0172-factorial-trailing-zeroes) |
 | [0412-fizz-buzz](https://github.com/libin2122/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/libin2122/Leetcode-Solution/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/libin2122/Leetcode-Solution/tree/master/0084-largest-rectangle-in-histogram) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/libin2122/Leetcode-Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0232-implement-queue-using-stacks](https://github.com/libin2122/Leetcode-Solution/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/libin2122/Leetcode-Solution/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/libin2122/Leetcode-Solution/tree/master/0682-baseball-game) |
