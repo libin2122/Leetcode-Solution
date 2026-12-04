@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/libin2122/Leetcode-Solution/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/libin2122/Leetcode-Solution/tree/master/0733-flood-fill) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
+| [0789-escape-the-ghosts](https://github.com/libin2122/Leetcode-Solution/tree/master/0789-escape-the-ghosts) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/libin2122/Leetcode-Solution/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1480-running-sum-of-1d-array](https://github.com/libin2122/Leetcode-Solution/tree/master/1480-running-sum-of-1d-array) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/libin2122/Leetcode-Solution/tree/master/0172-factorial-trailing-zeroes) |
 | [0412-fizz-buzz](https://github.com/libin2122/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
+| [0789-escape-the-ghosts](https://github.com/libin2122/Leetcode-Solution/tree/master/0789-escape-the-ghosts) |
 | [1447-simplified-fractions](https://github.com/libin2122/Leetcode-Solution/tree/master/1447-simplified-fractions) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/libin2122/Leetcode-Solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Recursion
