@@ -1,20 +1,25 @@
-def fun(s,dc,memo):
-    if(s in memo):
-        return memo[s]
-    ans=[]
-    if(dc[s]==1):
-        ans=[s]
-    for i in range(1,len(s)):
-        if(dc[s[:i]]==1):
-            a=fun(s[i:],dc,memo)
-            for x in a:
-                ans.append(s[:i]+" "+x)
-    memo[s]=ans
-    return ans
 class Solution:
-    def wordBreak(self, s: str, wordDict: List[str]) -> List[str]:
-        dc=defaultdict(lambda:0)
-        for a in wordDict:
-            dc[a]=1
-        return(fun(s,dc,{}))
+    def wordBreak(self, s: str, wordDict: list[str]) -> list[str]:
+        word_set = set(wordDict)
+        memo = {}
         
+        def backtrack(sub: str) -> list[str]:
+            if sub in memo:
+                return memo[sub]
+            if not sub:
+                return [""]
+            
+            res = []
+            for i in range(1, len(sub) + 1):
+                prefix = sub[:i]
+                if prefix in word_set:
+                    for next_sentence in backtrack(sub[i:]):
+                        if next_sentence:
+                            res.append(prefix + " " + next_sentence)
+                        else:
+                            res.append(prefix)
+                            
+            memo[sub] = res
+            return res
+            
+        return backtrack(s)
