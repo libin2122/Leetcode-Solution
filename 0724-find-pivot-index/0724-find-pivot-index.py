@@ -8,4 +8,3 @@ class Solution:
             s-=nums[ind]
         return -1
     #please upvote me it would encourage me alot
-        
