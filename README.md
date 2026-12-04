@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0140-word-break-ii) |
 | [0242-valid-anagram](https://github.com/libin2122/Leetcode-Solution/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/libin2122/Leetcode-Solution/tree/master/0412-fizz-buzz) |
+| [0420-strong-password-checker](https://github.com/libin2122/Leetcode-Solution/tree/master/0420-strong-password-checker) |
 | [0551-student-attendance-record-i](https://github.com/libin2122/Leetcode-Solution/tree/master/0551-student-attendance-record-i) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/libin2122/Leetcode-Solution/tree/master/1447-simplified-fractions) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/libin2122/Leetcode-Solution/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/libin2122/Leetcode-Solution/tree/master/0055-jump-game) |
+| [0420-strong-password-checker](https://github.com/libin2122/Leetcode-Solution/tree/master/0420-strong-password-checker) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/libin2122/Leetcode-Solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Trie
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/libin2122/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/libin2122/Leetcode-Solution/tree/master/0355-design-twitter) |
 | [0407-trapping-rain-water-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/libin2122/Leetcode-Solution/tree/master/0420-strong-password-checker) |
 | [0506-relative-ranks](https://github.com/libin2122/Leetcode-Solution/tree/master/0506-relative-ranks) |
 | [0743-network-delay-time](https://github.com/libin2122/Leetcode-Solution/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/libin2122/Leetcode-Solution/tree/master/1514-path-with-maximum-probability) |
