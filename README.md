@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/libin2122/Leetcode-Solution/tree/master/0451-sort-characters-by-frequency) |
 | [0551-student-attendance-record-i](https://github.com/libin2122/Leetcode-Solution/tree/master/0551-student-attendance-record-i) |
 | [0567-permutation-in-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0567-permutation-in-string) |
+| [0678-valid-parenthesis-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0678-valid-parenthesis-string) |
 | [1202-smallest-string-with-swaps](https://github.com/libin2122/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1447-simplified-fractions](https://github.com/libin2122/Leetcode-Solution/tree/master/1447-simplified-fractions) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/libin2122/Leetcode-Solution/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0312-burst-balloons](https://github.com/libin2122/Leetcode-Solution/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/libin2122/Leetcode-Solution/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/libin2122/Leetcode-Solution/tree/master/0416-partition-equal-subset-sum) |
+| [0678-valid-parenthesis-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0678-valid-parenthesis-string) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/libin2122/Leetcode-Solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3693-climbing-stairs-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/3693-climbing-stairs-ii) |
 ## Math
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/libin2122/Leetcode-Solution/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/libin2122/Leetcode-Solution/tree/master/0055-jump-game) |
 | [0420-strong-password-checker](https://github.com/libin2122/Leetcode-Solution/tree/master/0420-strong-password-checker) |
+| [0678-valid-parenthesis-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0678-valid-parenthesis-string) |
 | [0781-rabbits-in-forest](https://github.com/libin2122/Leetcode-Solution/tree/master/0781-rabbits-in-forest) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/libin2122/Leetcode-Solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Trie
@@ -266,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/libin2122/Leetcode-Solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0232-implement-queue-using-stacks](https://github.com/libin2122/Leetcode-Solution/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/libin2122/Leetcode-Solution/tree/master/0496-next-greater-element-i) |
+| [0678-valid-parenthesis-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/libin2122/Leetcode-Solution/tree/master/0682-baseball-game) |
 ## String Matching
 |  |
@@ -305,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/libin2122/Leetcode-Solution/tree/master/0020-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/libin2122/Leetcode-Solution/tree/master/0678-valid-parenthesis-string) |
 ## Tree
 |  |
 | ------- |
