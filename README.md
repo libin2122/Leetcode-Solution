@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/libin2122/Leetcode-Solution/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0049-group-anagrams](https://github.com/libin2122/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/libin2122/Leetcode-Solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/libin2122/Leetcode-Solution/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/libin2122/Leetcode-Solution/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/libin2122/Leetcode-Solution/tree/master/0149-max-points-on-a-line) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/libin2122/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/libin2122/Leetcode-Solution/tree/master/0058-length-of-last-word) |
 | [0139-word-break](https://github.com/libin2122/Leetcode-Solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0140-word-break-ii) |
 | [0242-valid-anagram](https://github.com/libin2122/Leetcode-Solution/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/libin2122/Leetcode-Solution/tree/master/0412-fizz-buzz) |
 | [0551-student-attendance-record-i](https://github.com/libin2122/Leetcode-Solution/tree/master/0551-student-attendance-record-i) |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/libin2122/Leetcode-Solution/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/libin2122/Leetcode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/libin2122/Leetcode-Solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/libin2122/Leetcode-Solution/tree/master/0149-max-points-on-a-line) |
 | [0198-house-robber](https://github.com/libin2122/Leetcode-Solution/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/libin2122/Leetcode-Solution/tree/master/0215-kth-largest-element-in-an-array) |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/libin2122/Leetcode-Solution/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/libin2122/Leetcode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/libin2122/Leetcode-Solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/libin2122/Leetcode-Solution/tree/master/0198-house-robber) |
 | [0312-burst-balloons](https://github.com/libin2122/Leetcode-Solution/tree/master/0312-burst-balloons) |
 | [0416-partition-equal-subset-sum](https://github.com/libin2122/Leetcode-Solution/tree/master/0416-partition-equal-subset-sum) |
@@ -186,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/libin2122/Leetcode-Solution/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/libin2122/Leetcode-Solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0140-word-break-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -208,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/libin2122/Leetcode-Solution/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0051-n-queens](https://github.com/libin2122/Leetcode-Solution/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0052-n-queens-ii) |
+| [0140-word-break-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0140-word-break-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -451,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/libin2122/Leetcode-Solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/libin2122/Leetcode-Solution/tree/master/0140-word-break-ii) |
 ## Brute-Force Search
 |  |
 | ------- |
